@@ -1,0 +1,6 @@
+requests
+pandas
+openpyxl
+langchain-openai
+langchain-core
+langgraph
