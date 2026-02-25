@@ -3,4 +3,5 @@ pandas
 openpyxl
 langchain-openai
 langchain-core
+langchain
 langgraph
